@@ -1094,7 +1094,7 @@
       <desc lang="EN">Signal Generator plugin.  Now supports Squeezeplay as well as SB2/3/Transporter.</desc>
       <title lang="EN">Signal Generator</title>
     </plugin>
-    <plugin name="HAScreenSaver" category="misc" creator="Nornode" icon="https://raw.githubusercontent.com/Nornode/lms-ha-screensaver/main/server-plugin/HAScreenSaver/HTML/EN/plugins/HAScreenSaver/html/images/icon.png" installations="15" link="https://github.com/Nornode/lms-ha-screensaver" maxTarget="*" minTarget="8.0" sha="9ad4fb16cb77de62cb7e07925abc93504401276b" url="https://github.com/Nornode/lms-ha-screensaver/releases/download/v2.0.1/HAScreenSaver-plugin-v2.0.1.zip" version="2.0.1">
+    <plugin name="HAScreenSaver" category="misc" creator="Nornode" icon="https://raw.githubusercontent.com/Nornode/lms-ha-screensaver/main/server-plugin/HAScreenSaver/HTML/EN/plugins/HAScreenSaver/html/images/icon.png" installations="15" link="https://github.com/Nornode/lms-ha-screensaver" maxTarget="*" minTarget="8.0" sha="8c3582a5dc52afdaf0bd3d4817bc668367931b7e" url="https://github.com/Nornode/lms-ha-screensaver/releases/download/v2.0.2/HAScreenSaver-plugin-v2.0.2.zip" version="2.0.2">
       <desc lang="EN">Stateless live proxy serving Home Assistant sensor states, weather condition, door/alert status, and radio alarm status to the Home Assistant Clock screensaver applet on Squeezebox Radio, Squeezebox Controller, Squeezebox Touch, and Jivelite, with zero long-term caching. Automatically serves the applet over plain local HTTP to Applet Installer.</desc>
       <title lang="EN">Home Assistant Screensaver</title>
     </plugin>
@@ -1504,7 +1504,7 @@
       <desc lang="EN">Keep track of what was playing while you were too busy to check the display.</desc>
       <title lang="EN">What Was That Tune?</title>
     </plugin>
-    <plugin name="RadioParadise" category="radio" changes="v3.6.0: add shortcut to play best quality stream of each mix. v3.6.7: improve bitrate display (thanks SamInPgh!)." creator="Michael Herger" email="slim@herger.net" icon="https://raw.githubusercontent.com/michaelherger/RadioParadise/master/HTML/EN/plugins/RadioParadise/html/icon.png" installations="6686" link="https://www.herger.net/slim-plugins/" maxTarget="*" minTarget="7.9" sha="70066db10b498739071a67df19454c5d6254b9ba" url="https://www.herger.net/_data/RadioParadise-3.6.7.zip" version="3.6.7">
+    <plugin name="RadioParadise" category="radio" changes="v3.7.0: support for ParaSoul und Velvet stations (thanks @hartzell!)." creator="Michael Herger" email="slim@herger.net" icon="https://raw.githubusercontent.com/michaelherger/RadioParadise/master/HTML/EN/plugins/RadioParadise/html/icon.png" installations="6686" link="https://www.herger.net/slim-plugins/" maxTarget="*" minTarget="7.9" sha="96f4fdd0385c01ee30cfd635400ca3bf1ef783eb" url="https://www.herger.net/_data/RadioParadise-3.7.0.zip" version="3.7.0">
       <desc lang="EN">Play the lossless, interactive Radio Paradise streams!</desc>
       <title lang="EN">Radio Paradise</title>
     </plugin>
