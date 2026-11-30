@@ -69,6 +69,7 @@ my $categoriesMap = {
 	'MaterialSkin' => 'skin',
 	'MixCloud' => 'musicservices',
 	'MultiLibrary' => 'scanning',
+	'Music247e' => 'musicservices',
 	'MyQobuz' => 'musicservices',
 	'PhilsLibraries' => 'scanning',
 	'PlanetRadio' => 'radio',
