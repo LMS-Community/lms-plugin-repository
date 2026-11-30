@@ -1,0 +1,32 @@
+name: Check forum link for repository inclusion
+
+on:
+  pull_request_target:
+    types: [opened]
+    paths:
+      - include.json
+
+permissions:
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # Do NOT check out PR code under pull_request_target.
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            if (/forums\.lyrion\.org\//i.test(pr.body || '')) return;
+
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: pr.number,
+              body: `Thanks for your contribution, @${pr.user.login}!
+
+            Before we add a repository to \`include.json\`, we ask that every plugin has an announcement/support thread on the [Lyrion forums](https://forums.lyrion.org/forum/user-forums/3rd-party-software).
+            This gives users a place to get early access, help and send feedback. And it allows the experts to to judge the quality and relevance of the plugin.
+
+            Please add a link to that thread in this PR's description. Thanks!`,
+            });
