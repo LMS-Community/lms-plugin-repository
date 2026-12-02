@@ -821,16 +821,16 @@
       <desc lang="FR">ContrÃ´le de vos pÃ©riphÃ©riques Domoticz depuis votre platine basÃ©e sur Jive. Le paramÃ©trage se fait dans l'onglet platine</desc>
       <title lang="EN">Domoticz Control</title>
     </plugin>
-    <plugin name="PowerSave" category="tools" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="649" link="" maxTarget="*" minTarget="7.4" sha="4cf01f941dea1f79914ae1251ae0f9df6230a43c" url="http://jasonholtzapple.github.io/slimdevices/plugins/powersave/7.4.1/PowerSave-7.4.1.zip" version="7.4.1">
+    <plugin name="PowerSave" category="tools" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="649" link="" maxTarget="*" minTarget="7.4" sha="4cf01f941dea1f79914ae1251ae0f9df6230a43c" url="https://jasonholtzapple.github.io/slimdevices/plugins/powersave/7.4.1/PowerSave-7.4.1.zip" version="7.4.1">
       <desc lang="EN">Power off your squeezebox after a certain amount of time (idle or otherwise)</desc>
       <title lang="EN">PowerSave</title>
     </plugin>
-    <plugin name="DirectPlay" category="misc" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="161" link="" maxTarget="*" minTarget="7.0" sha="b3b27559c72d514729914189a99df78ffebd28e3" url="http://jasonholtzapple.github.io/slimdevices/plugins/DirectPlay/7.0a2/DirectPlay.zip" version="7.0a2">
+    <plugin name="DirectPlay" category="misc" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="161" link="" maxTarget="*" minTarget="7.0" sha="b3b27559c72d514729914189a99df78ffebd28e3" url="https://jasonholtzapple.github.io/slimdevices/plugins/DirectPlay/7.0a2/DirectPlay.zip" version="7.0a2">
       <desc lang="EN">Play albums, artists or songs directly by database ID</desc>
       <title lang="EN">DirectPlay</title>
     </plugin>
-    <plugin name="QuickAccess" category="misc" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="122" link="" maxTarget="*" minTarget="7.0" sha="d2b80a4f9cb717115ee2413dae4a46d18e924a00" url="http://jasonholtzapple.github.io/slimdevices/plugins/quickaccess/7.3/QuickAccess_7_3.zip" version="7.3">
-      <desc lang="EN">QuickAccess provides similar functionality as Favorites plus the possibility to pass a playlist from player to player. Just press and hold a number button and the assigned playlist starts playing. You may select playlists from each player or your server's web interface. You will also need to place the custom.map file (http://jasonholtzapple.github.io/slimdevices/plugins/quickaccess/7.3/custom.map) in your Squeezecenter/IR directory by hand.</desc>
+    <plugin name="QuickAccess" category="misc" creator="Jason Holtzapple" email="jasonholtzapple@gmail.com" installations="122" link="" maxTarget="*" minTarget="7.0" sha="d2b80a4f9cb717115ee2413dae4a46d18e924a00" url="https://jasonholtzapple.github.io/slimdevices/plugins/quickaccess/7.3/QuickAccess_7_3.zip" version="7.3">
+      <desc lang="EN">QuickAccess provides similar functionality as Favorites plus the possibility to pass a playlist from player to player. Just press and hold a number button and the assigned playlist starts playing. You may select playlists from each player or your server's web interface. You will also need to place the custom.map file (https://jasonholtzapple.github.io/slimdevices/plugins/quickaccess/7.3/custom.map) in your Squeezecenter/IR directory by hand.</desc>
       <title lang="EN">QuickAccess</title>
     </plugin>
     <plugin name="ArchiveOrg" category="musicservices" creator="bpa" installations="284" link="" maxTarget="*" minTarget="8.3" sha="d17abcb7e0c77eebea75d0bced7ee339e9e0897e" url="https://bpa-code.github.io/bpaplugins/ArchiveOrg-V0_6.ZIP" version="0.6">
@@ -1043,7 +1043,7 @@
       <desc lang="EN">Limit queue history size</desc>
       <title lang="EN">Queue Limit</title>
     </plugin>
-    <plugin name="MarantzHTTP" category="hardware" creator="CypherMK" installations="7" link="https://forums.lyrion.org/forum/user-forums/3rd-party-software/1835219-announce-marantzhttp" maxTarget="*" minTarget="8.0" sha="ccce6593ce3a41789e6da2d20ac7a8dc0fb0a32c" url="https://github.com/CypherMK/Lyrion-MarantzHTTP/releases/download/v2.3.0/MarantzHTTP.v2.3.0.zip" version="2.3.0">
+    <plugin name="MarantzHTTP" category="hardware" creator="CypherMK" installations="7" link="https://forums.lyrion.org/forum/user-forums/3rd-party-software/1835219-announce-marantzhttp" maxTarget="*" minTarget="8.0" sha="3b2bbe0e5f8bec51b67a45b0af5118d5739a70b4" url="https://github.com/CypherMK/Lyrion-MarantzHTTP/releases/download/v2.3.2/MarantzHTTP.v2.3.2.zip" version="2.3.2">
       <desc lang="EN">Control Marantz and Denon AVRs via HTTP with volume sync, power management, sound modes and room presets.</desc>
       <desc lang="NL">Bedien Marantz en Denon receivers via HTTP met volume sync, standby beheer, geluidsmodi en Dirac/Audyssey presets.</desc>
       <title lang="EN">Marantz HTTP Control</title>
@@ -1189,7 +1189,7 @@
       <desc lang="EN">Creates continuous, discovery-driven playlists from any seed album using Last.fm track similarity. Plays albums from your local library or online services (TIDAL, Spotify).</desc>
       <title lang="EN">Album Mix</title>
     </plugin>
-    <plugin name="TIDAL" category="musicservices" creator="Michael Herger, philippe_44" icon="https://raw.githubusercontent.com/michaelherger/lms-plugin-tidal/main/HTML/EN/plugins/TIDAL/html/tidal_MTL_svg_tidal.png" installations="2384" link="https://github.com/michaelherger/lms-plugin-tidal" maxTarget="*" minTarget="8.3" sha="699a435f0c2ad024d635cfa865fc4be7bb080056" url="https://github.com/michaelherger/lms-plugin-tidal/releases/download/1.10.0/TIDAL.zip" version="1.10.0">
+    <plugin name="TIDAL" category="musicservices" creator="Michael Herger, philippe_44" icon="https://raw.githubusercontent.com/michaelherger/lms-plugin-tidal/main/HTML/EN/plugins/TIDAL/html/tidal_MTL_svg_tidal.png" installations="2384" link="https://github.com/michaelherger/lms-plugin-tidal" maxTarget="*" minTarget="8.3" sha="c1c09d3b7aef81d7ce9cce8c71c4f33bcf53be4e" url="https://github.com/michaelherger/lms-plugin-tidal/releases/download/1.11.0/TIDAL.zip" version="1.11.0">
       <desc lang="EN">TIDAL for local LMS use</desc>
       <title lang="EN">TIDAL local</title>
     </plugin>
@@ -1269,7 +1269,7 @@
       <desc lang="EN">Browse your ListenBrainz Fresh Releases feed in Lyrion Music Server</desc>
       <title lang="EN">ListenBrainz Fresh Releases</title>
     </plugin>
-    <plugin name="PitchforkReviews" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-Pitchfork-Reviews/main/PitchforkReviews/HTML/EN/plugins/PitchforkReviews/html/images/PitchforkReviewsIcon.png" installations="52" link="" maxTarget="*" minTarget="9.0.0" sha="9ab52b0c3687e6fd87bdef70b87b777848580ce1" url="https://simonarnold002.github.io/LMS-Pitchfork-Reviews/PitchforkReviews.zip" version="1.0.2">
+    <plugin name="PitchforkReviews" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-Pitchfork-Reviews/main/PitchforkReviews/HTML/EN/plugins/PitchforkReviews/html/images/PitchforkReviewsIcon.png" installations="52" link="" maxTarget="*" minTarget="9.0.0" sha="7a6f15dee6bd989e1bc488bdf4d10c2e3c546701" url="https://simonarnold002.github.io/LMS-Pitchfork-Reviews/PitchforkReviews.zip" version="1.0.17">
       <desc lang="EN">Browse Pitchfork album reviews in Lyrion Music Server and play the album from your streaming library</desc>
       <title lang="EN">Pitchfork Reviews</title>
     </plugin>
