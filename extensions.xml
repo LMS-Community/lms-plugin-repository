@@ -1110,8 +1110,9 @@
       <desc lang="EN">This plugin allows a network-ready Denon or Marantz AVR connected to an LMS player to be controlled from any Lyrion client app via telnet. In addition to automatically turning the AVR on and off and changing/muting the volume, other AVR settings can be adjusted using a set of client menus.</desc>
       <title lang="EN">Denon/Marantz AVR Control</title>
     </plugin>
-    <plugin name="SuperDateTime" catagory="information" category="information" creator="G Brown, D Grossman" icon="https://raw.githubusercontent.com/boom-X2/sdt-weather-com/main/30.png" installations="595" link="https://github.com/boom-X2/sdt-weather-com/" maxTarget="*" minTarget="7.4" sha="db49aeb21d83c0affc14ad75bc6c8ecb30d69389" url="https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.22/SuperDateTime.zip" version="5.12.22">
-      <changes lang="EN">Fixed Overtime game clock for CBB games.</changes>
+    <plugin name="SuperDateTime" catagory="information" category="information" creator="G Brown, D Grossman" icon="https://raw.githubusercontent.com/boom-X2/sdt-weather-com/main/30.png" installations="595" link="https://github.com/boom-X2/sdt-weather-com/" maxTarget="*" minTarget="7.4" sha="d87431ca5e90a9eadc4b32cbd2d24dd641260418" url="https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.23/SuperDateTime.zip" version="5.12.23">
+      <changes lang="EN">Fixed overtime detection in CFB games.
+			Removed leading space from &quot;Low&quot; for Jive based displays.</changes>
       <desc lang="EN">Displays local time, date, weather, sports, and stock information.</desc>
       <title lang="EN">SuperDateTime</title>
     </plugin>
