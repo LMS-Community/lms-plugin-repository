@@ -1169,7 +1169,7 @@
       <desc lang="EN">SqueezeESP32 additional player id (100/101)</desc>
       <title lang="EN">SqueezeESP32</title>
     </plugin>
-    <plugin name="SpotOn" category="musicservices" creator="Marek Stiefenhofer" email="sti@posteo.de" installations="549" link="https://github.com/stiefenm/spoton" maxTarget="*" minTarget="8.0" sha="2698750a4e4025ba3f2ded13cdfa58d41d4e14e1" target="unix|mac|windows" url="https://github.com/stiefenm/spoton/releases/download/v4.1.0/SpotOn-v4.1.0.zip" version="4.1.0">
+    <plugin name="SpotOn" category="musicservices" creator="Marek Stiefenhofer" email="sti@posteo.de" installations="549" link="https://github.com/stiefenm/spoton" maxTarget="*" minTarget="8.0" sha="7cd2a9e9faa99b4ee473adb627e281497370513e" target="unix|mac|windows" url="https://github.com/stiefenm/spoton/releases/download/v4.2.0/SpotOn-v4.2.0.zip" version="4.2.0">
       <desc lang="EN">Spotify plugin for Lyrion Music Server. Coming from 3.5.x: no Spotify Developer App any more - after the update, pair your account once in SpotOn Settings (see UPGRADING.md on GitHub).</desc>
       <desc lang="DE">Spotify-Plugin fuer Lyrion Music Server. Von 3.5.x kommend: keine Spotify Developer App mehr - nach dem Update das Konto einmal in den SpotOn-Einstellungen koppeln (siehe UPGRADING.md auf GitHub).</desc>
       <title lang="EN">SpotOn</title>
@@ -1420,7 +1420,7 @@
     </plugin>
     <plugin name="IgnoreDirREManager" category="scanning" creator="Michael Herger" email="slim@herger.net" installations="209" link="" maxTarget="*" minTarget="7.9" sha="d9b063d500cff9b46d9cdd9c4bbe910b8046ba9e" url="https://www.herger.net/_data/IgnoreDirREManager-0.1.zip" version="0.1">
       <desc lang="EN">Set a regular expression to ignore files and folders when scanning or browsing folders.</desc>
-      <desc lang="DE">Schliesse Dateien und Ordner mittels RegulÃÂ¤rer AusdrÃÂ¼cke beim Durchsuchen der Musik aus.</desc>
+      <desc lang="DE">Schliesse Dateien und Ordner mittels RegulÃ¤rer AusdrÃ¼cke beim Durchsuchen der Musik aus.</desc>
       <title lang="EN">Ignore files and folders</title>
       <title lang="DE">Dateien und Ordner ausschliessen</title>
     </plugin>
@@ -1450,7 +1450,7 @@
     </plugin>
     <plugin name="NoSetup" category="tools" creator="Michael Herger" email="slim@herger.net" installations="211" link="" maxTarget="*" minTarget="7.0" sha="e78981ba711281741f972700b4c94ea9c8b2be14" url="https://www.herger.net/_data/NoSetup-2.5.2.zip" version="2.5.2">
       <desc lang="EN">This plugins allows you to disable access to the settings pages from the Squeezebox Server's web interface.</desc>
-      <desc lang="DE">Mit diesem Plugin kÃÂ¶nnen Sie die Einstellungsseiten des Squeezebox Servers ausblenden.</desc>
+      <desc lang="DE">Mit diesem Plugin kÃ¶nnen Sie die Einstellungsseiten des Squeezebox Servers ausblenden.</desc>
       <title lang="EN">Enable/disable access to server settings</title>
       <title lang="DE">Einstellungen aus-/einblenden</title>
     </plugin>
@@ -1483,14 +1483,14 @@
     </plugin>
     <plugin name="MHCPAN" category="misc" creator="Michael Herger" email="slim@herger.net" link="" maxTarget="7.2" minTarget="7.0" sha="c930cf57e5814c55680098f3bcfad4e03a4138e3" target="win" url="https://www.herger.net/_data/MHCPAN.zip" version="0.1">
       <desc lang="EN">Some perl modules for Windows that are required by some of my plugins (Meteo, AlbumReview, Biography)</desc>
-      <desc lang="DE">Perl-Module fÃÂ¼r Windows, die fÃÂ¼r einige meiner Plugins benÃÂ¶tigt werden (Meteo, AlbumReview, Biography)</desc>
+      <desc lang="DE">Perl-Module fÃ¼r Windows, die fÃ¼r einige meiner Plugins benÃ¶tigt werden (Meteo, AlbumReview, Biography)</desc>
       <title lang="EN">CPAN Modules (Windows)</title>
       <title lang="DE">CPAN Module (Windows)</title>
     </plugin>
     <plugin name="WalkWithMe" category="tools" creator="Michael Herger" email="slim@herger.net" icon="https://www.herger.net/slim-plugins/icons/walkwithme.png" installations="793" link="" maxTarget="*" minTarget="7.6" sha="df3505b60cb582a36734bc9a0d4741176b898af1" url="https://www.herger.net/_data/WalkWithMe-1.1.3.zip" version="1.1.3">
       <changes lang="EN">1.1.0: add option to grab a playlist form another player, rather than pushing it; try to improve behaviour when moving a RandomPlay list. v1.1.1: add CLI support. v1.1.2: improved French translation. v1.1.3: sort players by name</changes>
       <desc lang="EN">Continue your listening on a different player - easily.</desc>
-      <desc lang="DE">Einfach die aktuelle Wiedergabeliste auf einem anderen GerÃÂ¤t weiterspielen.</desc>
+      <desc lang="DE">Einfach die aktuelle Wiedergabeliste auf einem anderen GerÃ¤t weiterspielen.</desc>
       <title lang="EN">Music Walk With Me</title>
       <title lang="DE">Musik marschier mit mir</title>
     </plugin>
