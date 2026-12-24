@@ -1043,7 +1043,7 @@
       <desc lang="EN">Display Kodi (XBMC) Now Playing info on a Squeezebox SB2/3/Classic display.</desc>
       <title lang="EN">XSqueezeDisplay</title>
     </plugin>
-    <plugin name="ArchiveLMA" category="musicservices" creator="Chad Dybdahl" icon="https://github.com/cdybdahl/lms-archive-org/releases/download/v1.36/icon.png" installations="45" link="https://github.com/cdybdahl/lms-archive-org" maxTarget="*" minTarget="7.0" sha="376eaf89fe8d890f0f94645e862db7858808927a" url="https://github.com/cdybdahl/lms-archive-org/releases/download/v1.37/ArchiveLMA-1.37.zip" version="1.37">
+    <plugin name="ArchiveLMA" category="musicservices" creator="Chad Dybdahl" icon="https://github.com/cdybdahl/lms-archive-org/releases/download/v1.36/icon.png" installations="45" link="https://github.com/cdybdahl/lms-archive-org" maxTarget="*" minTarget="7.0" sha="7ce6d772ee9000facafbcee61c9c3a5bbc3d3e32" url="https://github.com/cdybdahl/lms-archive-org/releases/download/v1.38/ArchiveLMA-1.38.zip" version="1.38">
       <desc lang="EN">Browse and stream one or more archive.org collections as a single merged catalog (defaults to the Aadam Jacobs Live Music Archive collection; configurable in Settings)</desc>
       <title lang="EN">Archive.org Browser</title>
     </plugin>
@@ -1139,7 +1139,7 @@
       <desc lang="EN">A Lyrion Music Server plugin that bridges Plex metadata into LMS when tracks are streamed through the Squeeze Plex Hub application.</desc>
       <title lang="EN">Squeeze Plex Hub</title>
     </plugin>
-    <plugin name="UnifiedHiFi" category="misc" creator="Open Horizon Labs" installations="61" link="https://forums.lyrion.org/forum/user-forums/3rd-party-hardware/1804977-roon-knob-includes-lms-support" maxTarget="*" minTarget="8.0" sha="4782720c929173aeeeb7c8525ee87738768ba2b5" url="https://github.com/open-horizon-labs/unified-hifi-control/releases/download/v4.1.1/lms-unified-hifi-control-4.1.1.zip" version="4.1.1">
+    <plugin name="UnifiedHiFi" category="misc" creator="Open Horizon Labs" installations="61" link="https://forums.lyrion.org/forum/user-forums/3rd-party-hardware/1804977-roon-knob-includes-lms-support" maxTarget="*" minTarget="8.0" sha="dd9971da30126b3e02eee6ee5022906d76f50a0a" url="https://github.com/open-horizon-labs/unified-hifi-control/releases/download/v4.1.2/lms-unified-hifi-control-4.1.2.zip" version="4.1.2">
       <desc lang="EN">Source-agnostic hi-fi control bridge for Roon, LMS, HQPlayer, and hardware knobs. Provides HTTP APIs, MQTT integration, and web UI for controlling your audio system from anywhere.</desc>
       <title lang="EN">Unified Hi-Fi Control</title>
     </plugin>
