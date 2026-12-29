@@ -429,7 +429,7 @@
       <desc lang="DA">Titler, forsider og lejlighedsvis programinformation for mere end 8300 radiostationer</desc>
       <title lang="EN">Radio Now Playing</title>
     </plugin>
-    <plugin name="ThisDay" category="misc" creator="Paul Webster" installations="24" link="https://github.com/PaulWebster/ThisDay" maxTarget="*" minTarget="9.0" sha="946c145f2182343792c741511d12a07bd0af7d06" url="http://radionowplaying.com/slimserver-rep/ThisDay-0.0.2.zip" version="0.0.2">
+    <plugin name="ThisDay" category="information" creator="Paul Webster" installations="24" link="https://github.com/PaulWebster/ThisDay" maxTarget="*" minTarget="9.0" sha="946c145f2182343792c741511d12a07bd0af7d06" url="http://radionowplaying.com/slimserver-rep/ThisDay-0.0.2.zip" version="0.0.2">
       <changes lang="EN">
 				- Use simple asterisk when highlighting track on non-browser controller
 				- Add new MTD album lists - including from &quot;1001 Albums You Must Hear Before You Die&quot; (lists as 1101 because of the extras in later editions)
@@ -983,6 +983,12 @@
       <title lang="EN">Marantz &amp; Denon AVR Manager</title>
       <title lang="NL">Marantz &amp; Denon AVR Manager</title>
     </plugin>
+    <plugin name="OmniFlow" category="playlists" creator="CypherMK" installations="8" link="https://github.com/CypherMK/Lyrion-OmniFlow" maxTarget="*" minTarget="8.2.0" sha="1f5b45b13ef861c8254ad296b9656bb03d410b8c" url="https://github.com/CypherMK/Lyrion-OmniFlow/releases/download/v1.5.0/OmniFlow.v1.5.0.zip" version="1.5.0">
+      <desc lang="EN">Don't Stop The Music provider using MusicIP or Bliss Mixer mix logic with a configurable minimum track rating filter, exclusions, cooldowns, and duration bounds.</desc>
+      <desc lang="NL">Don't Stop The Music-provider op basis van MusicIP- of Bliss Mixer-logica met instelbaar ratingfilter, uitsluitlijst, cooldowns en trackduurfilter.</desc>
+      <title lang="EN">OmniFlow</title>
+      <title lang="NL">OmniFlow</title>
+    </plugin>
     <plugin name="JukeboxMoods" category="playlists" creator="Dennis Swanepoel" installations="16" link="https://github.com/DennisSwanepoel/lms-jukebox-moods" maxTarget="*" minTarget="8.0" sha="de093cf74517717879075f0e1fe9df36700dfd46" url="https://github.com/DennisSwanepoel/lms-jukebox-moods/releases/download/v0.2.0/JukeboxMoods-0.2.0.zip" version="0.2.0">
       <desc lang="EN">Keeps the music playing when the queue runs out, using tag-based moods you can switch on the fly. Works with Don't Stop The Music. Inspired by Silverjuke.</desc>
       <title lang="EN">Jukebox Moods</title>
@@ -1148,7 +1154,7 @@
       <desc lang="EN">A Lyrion Music Server plugin that bridges Plex metadata into LMS when tracks are streamed through the Squeeze Plex Hub application.</desc>
       <title lang="EN">Squeeze Plex Hub</title>
     </plugin>
-    <plugin name="UnifiedHiFi" category="misc" creator="Open Horizon Labs" installations="64" link="https://forums.lyrion.org/forum/user-forums/3rd-party-hardware/1804977-roon-knob-includes-lms-support" maxTarget="*" minTarget="8.0" sha="dd9971da30126b3e02eee6ee5022906d76f50a0a" url="https://github.com/open-horizon-labs/unified-hifi-control/releases/download/v4.1.2/lms-unified-hifi-control-4.1.2.zip" version="4.1.2">
+    <plugin name="UnifiedHiFi" category="misc" creator="Open Horizon Labs" installations="64" link="https://forums.lyrion.org/forum/user-forums/3rd-party-hardware/1804977-roon-knob-includes-lms-support" maxTarget="*" minTarget="8.0" sha="0656febd9f059126f570dabdfbd9af50222f93b2" url="https://github.com/open-horizon-labs/unified-hifi-control/releases/download/v4.2.0/lms-unified-hifi-control-4.2.0.zip" version="4.2.0">
       <desc lang="EN">Source-agnostic hi-fi control bridge for Roon, LMS, HQPlayer, and hardware knobs. Provides HTTP APIs, MQTT integration, and web UI for controlling your audio system from anywhere.</desc>
       <title lang="EN">Unified Hi-Fi Control</title>
     </plugin>
@@ -1200,7 +1206,7 @@
       <desc lang="EN">Save albums from your library or any streaming service to a Listen Later list, with automatic Played tracking</desc>
       <title lang="EN">Listen Later</title>
     </plugin>
-    <plugin name="ListenBrainzFreshReleases" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-ListenBrainz-New-Releases/main/ListenBrainzFreshReleases/HTML/EN/plugins/ListenBrainzFreshReleases/html/images/ListenBrainzFreshReleasesIcon.png" installations="37" link="" maxTarget="*" minTarget="9.0.0" sha="49a4d286b8f02f201c2e05f828336f3627654ada" url="https://simonarnold002.github.io/LMS-ListenBrainz-New-Releases/ListenBrainzFreshReleases.zip" version="1.0.37">
+    <plugin name="ListenBrainzFreshReleases" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-ListenBrainz-New-Releases/main/ListenBrainzFreshReleases/HTML/EN/plugins/ListenBrainzFreshReleases/html/images/ListenBrainzFreshReleasesIcon.png" installations="37" link="" maxTarget="*" minTarget="9.0.0" sha="46cc72cfc7b5cd51d720613a223764c4eccba9ba" url="https://simonarnold002.github.io/LMS-ListenBrainz-New-Releases/ListenBrainzFreshReleases.zip" version="1.0.57">
       <desc lang="EN">Browse your ListenBrainz Fresh Releases feed in Lyrion Music Server</desc>
       <title lang="EN">ListenBrainz Fresh Releases</title>
     </plugin>
