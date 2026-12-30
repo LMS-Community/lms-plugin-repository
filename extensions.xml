@@ -983,7 +983,7 @@
       <title lang="EN">Marantz &amp; Denon AVR Manager</title>
       <title lang="NL">Marantz &amp; Denon AVR Manager</title>
     </plugin>
-    <plugin name="OmniFlow" category="playlists" creator="CypherMK" installations="8" link="https://github.com/CypherMK/Lyrion-OmniFlow" maxTarget="*" minTarget="8.2.0" sha="0139e6b2638b9b5f6f19b28b53c357d9fe66bf2f" url="https://github.com/CypherMK/Lyrion-OmniFlow/releases/download/v1.6.0/OmniFlow.v1.6.0.zip" version="1.6.0">
+    <plugin name="OmniFlow" category="playlists" creator="CypherMK" installations="8" link="https://github.com/CypherMK/Lyrion-OmniFlow" maxTarget="*" minTarget="8.2.0" sha="bcb09a8bb265a069222c8e685b4b218f0aa781e2" url="https://github.com/CypherMK/Lyrion-OmniFlow/releases/download/v1.6.1/OmniFlow.v1.6.1.zip" version="1.6.1">
       <desc lang="EN">Don't Stop The Music provider using MusicIP or Bliss Mixer mix logic with a configurable minimum track rating filter, exclusions, cooldowns, and duration bounds.</desc>
       <desc lang="NL">Don't Stop The Music-provider op basis van MusicIP- of Bliss Mixer-logica met instelbaar ratingfilter, uitsluitlijst, cooldowns en trackduurfilter.</desc>
       <title lang="EN">OmniFlow</title>
