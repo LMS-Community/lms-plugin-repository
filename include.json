@@ -87,6 +87,7 @@
 		"https://raw.githubusercontent.com/fdfreitas88/echoclassic/main/repo.xml",
 		"https://raw.githubusercontent.com/cdybdahl/lms-archive-org/master/repository.xml",
 		"https://raw.githubusercontent.com/DennisSwanepoel/lms-jukebox-moods/main/repo.xml",
+		"https://raw.githubusercontent.com/wilsonwaters/SqueezeABCListen/main/repo.xml",
 		"https://raw.githubusercontent.com/oweitman/LMS-shoutcast/master/public.xml"
 	],
 	"disabled": [
