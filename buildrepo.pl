@@ -103,7 +103,6 @@ my $categoriesMap = {
 	'Spottyi86pcsolarisBin' => 'misc',
 	'SqueezeCLIHandler' => 'tools',
 	'SQLPlayList' => 'playlists',
-	'SqueezeCLIHandler' => 'misc',
 	'SqueezeCloud' => 'musicservices',
 	'SqueezeDSP' => 'tools',
 	'SqueezeESP32' => 'hardware',
