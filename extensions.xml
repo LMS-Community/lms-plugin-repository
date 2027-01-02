@@ -226,12 +226,12 @@
   <plugins>
     <plugin name="BookmarkHistory" category="tools" creator="Martin Johnen" email="m.johnen@gmail.com" installations="357" link="http://forums.lyrion.org/showthread.php?102859-New-plugin-for-audio-bookmarks/" maxTarget="9.*" minTarget="7.6" sha="f7de9b4bcadf67d0b0cbea2cd4f14507bd8145e5" url="http://mjohnen.bplaced.net/repo/bookmarkhistory-1.2.26.zip" version="1.2.26">
       <desc lang="EN">Bookmark Plugin - Adds the possibility to bookmark audio files. Useful for radio dramas and audio books.</desc>
-      <desc lang="DE">Lesezeichen für kürzlich gehörte Alben. Nützlich für Hörspiele und Hörbücher.</desc>
+      <desc lang="DE">Lesezeichen fÃ¼r kÃ¼rzlich gehÃ¶rte Alben. NÃ¼tzlich fÃ¼r HÃ¶rspiele und HÃ¶rbÃ¼cher.</desc>
       <title lang="EN">Bookmarks</title>
     </plugin>
     <plugin name="DisableShuffle" category="playlists" creator="Martin Johnen" email="m.johnen@gmail.com" installations="69" link="http://forums.lyrion.org/showthread.php?102851-Plugin-to-suppress-quot-Shuffle-quot-quot-Repeat-quot-and-quot-Add-to-Playlist-quot-Modes" maxTarget="9.*" minTarget="7.6" sha="4913d1a55fcafab0b8cf2c0b3b3c720ea8c31bf6" url="http://mjohnen.bplaced.net/repo/disableshuffle-1.0.1.zip" version="1.0.1">
       <desc lang="EN">Allows to disable shuffle, repeat and &quot;add to playlist&quot; mode for all clients. You can allow or disable each of these modes in the plugin settings.</desc>
-      <desc lang="DE">Ermöglicht es die Shuffle, Repeat und &quot;an Playliste anhängen&quot;-Modi für alle Clients zu sperren. Sie können jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
+      <desc lang="DE">ErmÃ¶glicht es die Shuffle, Repeat und &quot;an Playliste anhÃ¤ngen&quot;-Modi fÃ¼r alle Clients zu sperren. Sie kÃ¶nnen jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
       <title lang="EN">Disable Shuffle</title>
     </plugin>
     <plugin name="iPeng" category="skin" creator="Joerg Schwieder" email="coolio@penguinlovesmusic.com" link="http://penguinlovesmusic.com" maxTarget="7.5+" minTarget="7.0a" sha="295a4d8e324a664fe5abd766e66ec85d371477b6" url="http://penguinlovesmusic.de/wp-content/uploads/2009/08/iPeng054.zip" version="0.5.4">
@@ -983,7 +983,7 @@
       <title lang="EN">Marantz &amp; Denon AVR Manager</title>
       <title lang="NL">Marantz &amp; Denon AVR Manager</title>
     </plugin>
-    <plugin name="OmniFlow" category="playlists" creator="CypherMK" installations="11" link="https://github.com/CypherMK/Lyrion-OmniFlow" maxTarget="*" minTarget="8.2.0" sha="3d0ca740101756805446ec2ee1e45aaf6f6c819b" url="https://github.com/CypherMK/Lyrion-OmniFlow/releases/download/v1.6.4/OmniFlow.v1.6.4.zip" version="1.6.4">
+    <plugin name="OmniFlow" category="playlists" creator="CypherMK" installations="11" link="https://github.com/CypherMK/Lyrion-OmniFlow" maxTarget="*" minTarget="8.2.0" sha="72118e968672df59196c1e72603babb8d80815fe" url="https://github.com/CypherMK/Lyrion-OmniFlow/releases/download/v1.7.0/OmniFlow.v1.7.0.zip" version="1.7.0">
       <desc lang="EN">Don't Stop The Music provider using MusicIP or Bliss Mixer mix logic with a configurable minimum track rating filter, exclusions, cooldowns, and duration bounds.</desc>
       <desc lang="NL">Don't Stop The Music-provider op basis van MusicIP- of Bliss Mixer-logica met instelbaar ratingfilter, uitsluitlijst, cooldowns en trackduurfilter.</desc>
       <title lang="EN">OmniFlow</title>
@@ -1333,7 +1333,7 @@
       <desc lang="EN">Allows the &quot;sleep&quot; mode for any given player to fade the music out over the entire sleep period, rather than playing at a constant volume until the last minute. (Boom, Classic, Radio, Receiver, Slimp3, SoftSqueeze, Squeezebox1, Touch, Transporter)</desc>
       <title lang="EN">SleepFade</title>
     </plugin>
-    <plugin name="SqueezeCLIHandler" category="misc" creator="Watkins, Peter" email="peter@townsendwatkins.com" installations="161" link="" maxTarget="9.*" minTarget="7.5" sha="7d258ac74534615dad355f04759039b2968454e0" url="https://tuxreborn.netlify.app/slim/slim7/SqueezeCLIHandler/SqueezeCLIHandler-0.8.zip" version="0.8">
+    <plugin name="SqueezeCLIHandler" category="tools" creator="Watkins, Peter" email="peter@townsendwatkins.com" installations="161" link="" maxTarget="9.*" minTarget="7.5" sha="7d258ac74534615dad355f04759039b2968454e0" url="https://tuxreborn.netlify.app/slim/slim7/SqueezeCLIHandler/SqueezeCLIHandler-0.8.zip" version="0.8">
       <changes lang="EN">0.8: updated URL and email in plugin info; 0.7: allow in LMS 9.* (untested); 0.6: allow running in LMS 8.0; 0.5: probably last release until/unless http://bugs.slimdevices.com/show_bug.cgi?id=16188 is fixed; 0.3: can assign &quot;title&quot; arg for display; 0.2: no longer gets stuck on squeezecli/squeezeexec playlist items</changes>
       <desc lang="EN">Plugin to provide &quot;squeezecli:&quot; and &quot;squeezexec:&quot; protocol handlers so actions can be embedded in playlists.</desc>
       <title lang="EN">SqueezeCLI Handler</title>
