@@ -226,12 +226,12 @@
   <plugins>
     <plugin name="BookmarkHistory" category="tools" creator="Martin Johnen" email="m.johnen@gmail.com" installations="357" link="http://forums.lyrion.org/showthread.php?102859-New-plugin-for-audio-bookmarks/" maxTarget="9.*" minTarget="7.6" sha="f7de9b4bcadf67d0b0cbea2cd4f14507bd8145e5" url="http://mjohnen.bplaced.net/repo/bookmarkhistory-1.2.26.zip" version="1.2.26">
       <desc lang="EN">Bookmark Plugin - Adds the possibility to bookmark audio files. Useful for radio dramas and audio books.</desc>
-      <desc lang="DE">Lesezeichen fÃ¼r kÃ¼rzlich gehÃ¶rte Alben. NÃ¼tzlich fÃ¼r HÃ¶rspiele und HÃ¶rbÃ¼cher.</desc>
+      <desc lang="DE">Lesezeichen für kürzlich gehörte Alben. Nützlich für Hörspiele und Hörbücher.</desc>
       <title lang="EN">Bookmarks</title>
     </plugin>
     <plugin name="DisableShuffle" category="playlists" creator="Martin Johnen" email="m.johnen@gmail.com" installations="69" link="http://forums.lyrion.org/showthread.php?102851-Plugin-to-suppress-quot-Shuffle-quot-quot-Repeat-quot-and-quot-Add-to-Playlist-quot-Modes" maxTarget="9.*" minTarget="7.6" sha="4913d1a55fcafab0b8cf2c0b3b3c720ea8c31bf6" url="http://mjohnen.bplaced.net/repo/disableshuffle-1.0.1.zip" version="1.0.1">
       <desc lang="EN">Allows to disable shuffle, repeat and &quot;add to playlist&quot; mode for all clients. You can allow or disable each of these modes in the plugin settings.</desc>
-      <desc lang="DE">ErmÃ¶glicht es die Shuffle, Repeat und &quot;an Playliste anhÃ¤ngen&quot;-Modi fÃ¼r alle Clients zu sperren. Sie kÃ¶nnen jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
+      <desc lang="DE">Ermöglicht es die Shuffle, Repeat und &quot;an Playliste anhängen&quot;-Modi für alle Clients zu sperren. Sie können jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
       <title lang="EN">Disable Shuffle</title>
     </plugin>
     <plugin name="iPeng" category="skin" creator="Joerg Schwieder" email="coolio@penguinlovesmusic.com" link="http://penguinlovesmusic.com" maxTarget="7.5+" minTarget="7.0a" sha="295a4d8e324a664fe5abd766e66ec85d371477b6" url="http://penguinlovesmusic.de/wp-content/uploads/2009/08/iPeng054.zip" version="0.5.4">
@@ -1070,7 +1070,7 @@
       <desc lang="EN">A responsive classic iPad-style LMS interface with advanced library, queue, player, signal-path and optional DSP controls.</desc>
       <title lang="EN">Echo Classic</title>
     </plugin>
-    <plugin name="RadioBrowser" category="radio" creator="hjelev" email="jeleff@gmail.com" installations="337" link="https://masoko.net/lyr-radio-browser/" maxTarget="9.*" minTarget="8.0" sha="718e0bef877d5c047b0a2047210203d61ab90ec2" url="https://github.com/hjelev/lyr-radio-browser/releases/download/v0.3.10/RadioBrowser-0.3.10.zip" version="0.3.10">
+    <plugin name="RadioBrowser" category="radio" creator="hjelev" email="jeleff@gmail.com" installations="337" link="https://masoko.net/lyr-radio-browser/" maxTarget="9.*" minTarget="8.0" sha="aa568f78f69761e719494bb557867dc609ffd004" url="https://github.com/hjelev/lyr-radio-browser/releases/download/v0.4.1/RadioBrowser-0.4.1.zip" version="0.4.1">
       <desc lang="EN">Browse and play internet radio stations from the community-driven Radio Browser directory (api.radio-browser.info). Search, top stations, by tag/genre and by country.</desc>
       <title lang="EN">Radio Browser</title>
     </plugin>
@@ -1206,11 +1206,11 @@
       <desc lang="EN">Save albums from your library or any streaming service to a Listen Later list, with automatic Played tracking</desc>
       <title lang="EN">Listen Later</title>
     </plugin>
-    <plugin name="ListenBrainzFreshReleases" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-ListenBrainz-New-Releases/main/ListenBrainzFreshReleases/HTML/EN/plugins/ListenBrainzFreshReleases/html/images/ListenBrainzFreshReleasesIcon.png" installations="39" link="" maxTarget="*" minTarget="9.0.0" sha="46cc72cfc7b5cd51d720613a223764c4eccba9ba" url="https://simonarnold002.github.io/LMS-ListenBrainz-New-Releases/ListenBrainzFreshReleases.zip" version="1.0.57">
+    <plugin name="ListenBrainzFreshReleases" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-ListenBrainz-New-Releases/main/ListenBrainzFreshReleases/HTML/EN/plugins/ListenBrainzFreshReleases/html/images/ListenBrainzFreshReleasesIcon.png" installations="39" link="" maxTarget="*" minTarget="9.0.0" sha="3b389038f46b79494291ba315b425868975028ef" url="https://simonarnold002.github.io/LMS-ListenBrainz-New-Releases/ListenBrainzFreshReleases.zip" version="1.0.58">
       <desc lang="EN">Browse your ListenBrainz Fresh Releases feed in Lyrion Music Server</desc>
       <title lang="EN">ListenBrainz Fresh Releases</title>
     </plugin>
-    <plugin name="PitchforkReviews" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-Pitchfork-Reviews/main/PitchforkReviews/HTML/EN/plugins/PitchforkReviews/html/images/PitchforkReviewsIcon.png" installations="72" link="" maxTarget="*" minTarget="9.0.0" sha="7a6f15dee6bd989e1bc488bdf4d10c2e3c546701" url="https://simonarnold002.github.io/LMS-Pitchfork-Reviews/PitchforkReviews.zip" version="1.0.17">
+    <plugin name="PitchforkReviews" category="musicservices" creator="CrystalGipsy" icon="https://raw.githubusercontent.com/SimonArnold002/LMS-Pitchfork-Reviews/main/PitchforkReviews/HTML/EN/plugins/PitchforkReviews/html/images/PitchforkReviewsIcon.png" installations="72" link="" maxTarget="*" minTarget="9.0.0" sha="aec58700fea5ee571e57b100f3cc4f4bd9c8a9d4" url="https://simonarnold002.github.io/LMS-Pitchfork-Reviews/PitchforkReviews.zip" version="1.0.18">
       <desc lang="EN">Browse Pitchfork album reviews in Lyrion Music Server and play the album from your streaming library</desc>
       <title lang="EN">Pitchfork Reviews</title>
     </plugin>
