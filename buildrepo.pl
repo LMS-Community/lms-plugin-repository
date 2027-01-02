@@ -189,7 +189,7 @@ for my $url (sort @{$includes->{repositories}}) {
 		if (!$content) {
 			if (-f $cache_file) {
 				warn "using cached version $cache_file\n";
-				open(my $fh, '<:utf8', $cache_file) or warn "Could not read cache file: $!";
+				open(my $fh, '<:raw', $cache_file) or warn "Could not read cache file: $!";
 				$content = <$fh>;
 				close($fh);
 				$cachedRepo = 1;
@@ -214,13 +214,12 @@ for my $url (sort @{$includes->{repositories}}) {
 			}
 		}
 
-		$content = $resp->decoded_content;
+		# keep the raw bytes: the XML parser decodes them according to the XML declaration
+		$content = $resp->decoded_content(charset => 'none');
 	}
 
 	if ($content) {
 		print "$url\n";
-
-		utf8::encode($content);
 
 		my $xml = eval { XMLin($content,
 			SuppressEmpty => 1,
@@ -235,7 +234,7 @@ for my $url (sort @{$includes->{repositories}}) {
 
 		# Write content to cache file if not cached already
 		if (!$cachedRepo) {
-			open(my $fh, '>:utf8', $cache_file) or warn "Could not write cache file $cache_file: $!";
+			open(my $fh, '>:raw', $cache_file) or warn "Could not write cache file $cache_file: $!";
 			print $fh $content;
 			close($fh);
 		}
